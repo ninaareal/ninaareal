@@ -19,40 +19,7 @@
 
 ---
 
-## `01 // SYSTEM_INITIALIZATION`
-
-```text
-╭──────────────────────────────────────────────────────────────╮
-│                  NINA // AI SYSTEM CORE                     │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│  SYSTEM STATUS       ████████████████████  ONLINE            │
-│  DATA ENGINE         ███████████████████░  ACTIVE            │
-│  API NETWORK         ████████████████████  CONNECTED         │
-│  AUTOMATION CORE     ██████████████████░░  RUNNING           │
-│  AI RESEARCH         ███████████████░░░░░  LEARNING          │
-│                                                              │
-│  ┌────────────────────────────────────────────────────────┐  │
-│  │  INPUT       →       PROCESS       →       INTELLIGENCE │  │
-│  │                                                        │  │
-│  │  DATA       →       AUTOMATION    →       DECISION     │  │
-│  │  API        →       INTEGRATION   →       SOLUTION     │  │
-│  └────────────────────────────────────────────────────────┘  │
-│                                                              │
-│  CURRENT MODE: BUILD / AUTOMATE / ANALYZE / LEARN            │
-│                                                              │
-╰──────────────────────────────────────────────────────────────╯
-```
-
-<div align="center">
-
-### `Building systems that understand data, automate processes and create intelligence.`
-
-</div>
-
----
-
-# `02 // ABOUT_ME`
+# ABOUT ME
 
 <div align="center">
 
@@ -89,83 +56,73 @@ Meu objetivo é aproximar cada vez mais essas áreas:
 
 ---
 
-# `03 // TECHNOLOGY_STACK`
+# TECHNOLOGY STACK
 
 <div align="center">
 
-### `DEVELOPMENT`
+### 💻 Development
 
-<img src="https://skillicons.dev/icons?i=python,javascript,php,html,css,cs" />
-
-<br><br>
-
-### `DATABASES`
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,oracle" />
+<img src="https://skillicons.dev/icons?i=python,cs,php,html,css,mysql,postgres,git,github" />
 
 <br><br>
 
-### `DATA & BI`
+### 📊 Data & Intelligence
 
-<img src="https://skillicons.dev/icons?i=powerbi" />
-
-<br><br>
-
-### `APIs & AUTOMATION`
-
-<img src="https://skillicons.dev/icons?i=fastapi,git,github" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql" />
 
 <br><br>
 
-### `AI`
-
-<img src="https://skillicons.dev/icons?i=claude" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/DAX-512BD4?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-00F0FF?style=for-the-badge&logo=database&logoColor=black"/>
 
 <br><br>
 
-### `ENTERPRISE`
+### ⚙️ Enterprise & Tools
 
-<img src="https://skillicons.dev/icons?i=sap,jira,servicenow" />
+<img src="https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge&logo=servicenow&logoColor=white"/>
+<img src="https://img.shields.io/badge/GLPI-1F6FEB?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logo=microsoft&logoColor=white"/>
 
 </div>
 
 ---
 
-# `04 // MY_TECH_ECOSYSTEM`
+## SYSTEM INITIALIZATION
 
 ```text
-                         ┌──────────────────────┐
-                         │   ARTIFICIAL         │
-                         │   INTELLIGENCE       │
-                         └──────────┬───────────┘
-                                    │
-                                    ▼
-       ┌──────────────┐     ┌──────────────────┐
-       │    PYTHON    │────►│    AUTOMATION    │
-       └──────────────┘     └────────┬─────────┘
-                                     │
-                     ┌───────────────┼───────────────┐
-                     ▼               ▼               ▼
-              ┌────────────┐  ┌────────────┐  ┌────────────┐
-              │    APIs    │  │    DATA    │  │   SQL/DB   │
-              └─────┬──────┘  └─────┬──────┘  └─────┬──────┘
-                    │                │                │
-                    └────────────────┼────────────────┘
-                                     ▼
-                            ┌─────────────────┐
-                            │  INTELLIGENCE   │
-                            │   & INSIGHTS    │
-                            └────────┬────────┘
-                                     │
-                                     ▼
-                            ┌─────────────────┐
-                            │    DECISIONS    │
-                            └─────────────────┘
+╭──────────────────────────────────────────────────────────────╮
+│                  NINA // AI SYSTEM CORE                     │
+├──────────────────────────────────────────────────────────────┤
+│                                                              │
+│  SYSTEM STATUS       ████████████████████  ONLINE            │
+│  DATA ENGINE         ███████████████████░  ACTIVE            │
+│  API NETWORK         ████████████████████  CONNECTED         │
+│  AUTOMATION CORE     ██████████████████░░  RUNNING           │
+│  AI RESEARCH         ███████████████░░░░░  LEARNING          │
+│                                                              │
+│  ┌────────────────────────────────────────────────────────┐  │
+│  │  INPUT       →       PROCESS       →       INTELLIGENCE │  │
+│  │                                                        │  │
+│  │  DATA       →       AUTOMATION    →       DECISION     │  │
+│  │  API        →       INTEGRATION   →       SOLUTION     │  │
+│  └────────────────────────────────────────────────────────┘  │
+│                                                              │
+│  CURRENT MODE: BUILD / AUTOMATE / ANALYZE / LEARN            │
+│                                                              │
+╰──────────────────────────────────────────────────────────────╯
 ```
 
+<div align="center">
+
+### `Building systems that understand data, automate processes and create intelligence.`
+
+</div>
 ---
 
-# `05 // FEATURED_PROJECTS`
+# FEATURED_PROJECTS
 
 <div align="center">
 
@@ -281,35 +238,7 @@ Laboratório dedicado ao desenvolvimento e análise de **integrações entre sis
 
 ---
 
-# `06 // AUTOMATION_MINDSET`
-
-<div align="center">
-
-```text
-╭─────────────────────────────────────────────────────────────╮
-│                                                             │
-│       IF A TASK IS REPEATED → AUTOMATE IT                  │
-│                                                             │
-│       IF DATA EXISTS        → ANALYZE IT                   │
-│                                                             │
-│       IF SYSTEMS ARE        → CONNECT THEM                 │
-│       DISCONNECTED                                         │
-│                                                             │
-│       IF INFORMATION IS     → TURN IT INTO                 │
-│       COMPLEX                  INTELLIGENCE                 │
-│                                                             │
-╰─────────────────────────────────────────────────────────────╯
-```
-
-</div>
-
-Meu objetivo não é apenas desenvolver código.
-
-É entender o **problema por trás do código** e encontrar uma maneira melhor de resolvê-lo.
-
----
-
-# `07 // CURRENT_OBJECTIVES`
+# CURRENT OBJECTIVES
 
 <div align="center">
 
@@ -320,9 +249,14 @@ Meu objetivo não é apenas desenvolver código.
 |    🔗 APIs    |   `ACTIVE`  | Evoluir integrações entre sistemas       |
 |    📊 Data    |   `ACTIVE`  | Construir soluções orientadas a dados    |
 |   🐍 Python   | `EXPANDING` | Desenvolver automações e backends        |
-|    🗄️ SQL    | `EXPANDING` | Aprofundar análise e engenharia de dados |
+|    🗄️ SQL    | `EXPANDING` | Aprofundar análise e engenharia de dados  |
 |    ☁️ Cloud   |    `NEXT`   | Evoluir conhecimentos em cloud           |
 |  🔐 Security  |    `NEXT`   | Aprofundar segurança da informação       |
+
+Meu objetivo não é apenas desenvolver código.
+
+É entender o **problema por trás do código** e encontrar uma maneira melhor de resolvê-lo.
+
 
 </div>
 
@@ -344,7 +278,7 @@ Meu objetivo não é apenas desenvolver código.
 
 ---
 
-# `09 // GITHUB_ANALYTICS`
+# GITHUB ANALYTICS
 
 <div align="center">
 
@@ -357,18 +291,6 @@ Meu objetivo não é apenas desenvolver código.
 <br><br>
 
 <img src="https://streak-stats.demolab.com?user=ninaareal&theme=transparent&hide_border=true&background=071A1F&ring=7C3AED&fire=9B7EDE&currStreakLabel=C4A7FF&sideLabels=C9D1D9&dates=94A3B8"/>
-
-</div>
-
----
-
-# CONTRIBUTION_AI
-
-<div align="center">
-
-### 🐍 `CONTRIBUTION NEURAL PATH`
-
-<img src="https://raw.githubusercontent.com/ninaareal/ninaareal/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
